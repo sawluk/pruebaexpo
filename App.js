@@ -6,6 +6,7 @@ export default function App() {
     <View style={styles.container}>
       <Text>Hola mundo 🤘</Text>
       <Text>Mi primer app con React Native</Text>
+      <Text>Hola otra vez</Text>
       
       <StatusBar style="auto" />
     </View>
